@@ -28,7 +28,7 @@ FileSleuth is a cybersecurity project designed to inspect files, identify their 
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/RayanNajam/FileSleuth.git
 ```
 
 Navigate into the project directory:
@@ -37,7 +37,7 @@ Navigate into the project directory:
 cd Filesleuth
 ```
 
-Install dependencies:
+Install dependencies(NOT YET NEEDED):
 
 ```bash
 pip install -r requirements.txt
@@ -45,7 +45,7 @@ pip install -r requirements.txt
 
 ## Usage
 
-Run FileSleuth:
+Run FileSleuth(further development ongoing):
 
 ```bash
 python -m filesleuth.FileSleuth
