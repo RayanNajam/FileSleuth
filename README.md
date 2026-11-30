@@ -75,7 +75,7 @@ Filesleuth/
 
 ## Disclaimer
 
-FileSleuth is an beginner educational cybersecurity project.
+FileSleuth is a beginner educational cybersecurity project.
 
 Its not meant to be used at a professional level just for learning purposes as it doesnt give analysis in detail
 
@@ -92,4 +92,4 @@ Currently under development.
 ## Author
 
 Rayan Najam
-A junior cyber dev
+A junior cyber developer
